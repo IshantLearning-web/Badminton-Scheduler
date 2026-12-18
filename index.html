@@ -36,7 +36,7 @@ Dkid</textarea></div></div>
 <script>
 (() => {
 const $=id=>document.getElementById(id);
-const defaults={players:["Ishant","Ujjwal","Rhythim","Chavvi","Kritika","Dkid"],hours:"2",duration:"10"};
+const defaults={players:["Ishant","Ujjwal","Rhythim","Bajrangi","Chavvi","Kritika","Dkid"],hours:"2",duration:"10"};
 let latestText="";
 function parseNames(raw){return raw.includes("\n")?raw.split(/\n+/):raw.split(",");}
 function combinations(n){const out=[];for(let a=0;a<n;a++)for(let b=a+1;b<n;b++)for(let c=b+1;c<n;c++)for(let d=c+1;d<n;d++){out.push([[a,b],[c,d]],[[a,c],[b,d]],[[a,d],[b,c]]);}return out;}
